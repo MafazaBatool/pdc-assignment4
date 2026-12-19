@@ -1,0 +1,8 @@
+input.csv
+out_serial/
+out_parallel_*/
+__pycache__/
+*.png
+timings_raw.csv
+results.csv
+final_n.txt
