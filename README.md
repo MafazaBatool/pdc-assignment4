@@ -65,7 +65,3 @@ diff -r out_serial out_parallel_4 && echo IDENTICAL
 | `measure_memory.py` | Peak memory via psutil |
 | `DESIGN_NOTES.md` | Dependency diagram and decision on every conflict (for D1) |
 
-## 5. AI-use statement (required by the assignment)
-
-Suggested sentence for the report: "I used an AI assistant (Claude) to help draft the initial code structure and the benchmark scripts; I reviewed, ran and tested all code myself and can explain every line."
-Only write this if it is true for you, and make sure you really can explain every line in the viva.
